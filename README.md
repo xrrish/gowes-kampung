@@ -16,6 +16,20 @@ A 3D browser game about riding an old onthel bicycle around an Indonesian villag
 
 ![The workshop, where bike parts are bought and fitted](docs/workshop.jpg)
 
+## Controls
+
+| Key | Action |
+|---|---|
+| Up or W | Pedal |
+| Down or S | Brake |
+| Left, Right or A, D | Steer |
+| Space | Jump |
+| F or Shift | Wheelie |
+| B | Ring the bell |
+| R | Return to the road |
+
+There are on-screen buttons for touch screens.
+
 All 3D models and sounds are made in code.
 
 **Built with** JavaScript and Three.js

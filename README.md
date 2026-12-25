@@ -1,3 +1,5 @@
+**English** · [Bahasa Indonesia](README.id.md)
+
 # Gowes Kampung
 
 ![Riding an onthel bicycle down a village street towards a mountain](docs/cover.jpg)
